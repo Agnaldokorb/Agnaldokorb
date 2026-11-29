@@ -5,8 +5,8 @@ Sou apaixonado por tecnologia e estou sempre em busca de novos conhecimentos e d
 - [x] HTML & CSS `(escola.formacao.dev/)` **2025**
 - [x] Javascript basico `(escola.formacao.dev/)` **2025**
 - [x] Typescript basico `(escola.formacao.dev/)` **2025**
+- [x] Desenvolvedor front-end [react] `(SCTEC, SENAI-SC)` **2026**
 - [ ] Engenharia de software `(universidade Estacio)` **2º Semestre**
-- [ ] Desenvolvedor front-end [react] `(SCTEC, SENAI-SC)` **2º Periodo**
 
 Estou sempre buscando me aperfeiçoar nas últimas e mais avançadas tecnologias do mercado, para assim crescer profissionalmente. 
 
